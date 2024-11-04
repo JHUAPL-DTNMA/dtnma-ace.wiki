@@ -2,7 +2,7 @@ This page defines the workflow for development, i.e. branch naming conventions, 
 
 # Branches
 
-Standard convention for development branches is to branch off the `apl-fy24` branch which is the primary development branch for the repository, the merging of this branch will mark a new release. Naming of branches should be `<issue number>-<short description related to issue title>`, e.g. `.
+Standard convention for development branches is to branch off the `apl-fy24` branch which is the primary development branch for the repository, the merging of this branch will mark a new release. Naming of branches should be `<issue number>-<short description related to issue title>`.
 
 # Source Labeling
 
