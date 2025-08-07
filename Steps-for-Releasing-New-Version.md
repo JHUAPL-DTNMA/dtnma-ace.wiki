@@ -3,7 +3,7 @@ When it is time to release a new version of reference tools (either a minor or m
 Pre-release steps:
 
 1. If necessary, update the copyright year in the following files:
-   * [`apply_license.sh`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/apply_license.sh#L32)
+   * [`apply_license.sh`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/apply_license.sh#L37)
    * [`docs/conf.py`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/docs/conf.py#L38)
 1. Ensure the license markings are all up-to-date using:
    ```sh
