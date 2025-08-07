@@ -1,4 +1,4 @@
-When it is time to release a new version of reference tools (either a minor or major version), you can follow the two procedures below.
+When it is time to release a new version of ACE (either a minor or major version), you can follow the two procedures below.
 
 Pre-release steps:
 
