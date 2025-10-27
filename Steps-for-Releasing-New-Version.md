@@ -2,6 +2,7 @@ When it is time to release a new version of ACE (either a minor or major version
 
 Pre-release steps:
 
+1. Ensure the version field of [`pyproject.toml`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/pyproject.toml#L7) has the correct value.
 1. If necessary, update the copyright year in the following files:
    * [`apply_license.sh`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/apply_license.sh#L37)
    * [`docs/conf.py`](https://github.com/JHUAPL-DTNMA/dtnma-ace/blob/main/docs/conf.py#L38)
